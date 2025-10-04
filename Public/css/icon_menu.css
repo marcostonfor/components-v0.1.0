@@ -1,0 +1,12 @@
+#icon-container {
+    width: fit-content;    
+    border: 0.2vw solid black;
+    overflow: hidden;
+}
+
+.bar-icon {
+    width: 3rem;
+    height: 0.5rem;
+    background-color: black;
+    margin: 0.3vh auto;
+}
